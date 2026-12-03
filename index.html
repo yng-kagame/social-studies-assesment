@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Studies Assessment</title>
+<style>
+:root{--ink:#172033;--muted:#667085;--line:#e5e9f0;--blue:#2457c5;--bg:#f3f5f9;--green:#168653}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+.top{background:#14213d;color:#fff;padding:18px max(22px,calc((100% - 850px)/2));display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-size:13px;font-weight:700;letter-spacing:1.4px}.tag{font-size:11px;border:1px solid #ffffff55;border-radius:20px;padding:6px 10px;color:#e5edff}
+main{max-width:850px;margin:34px auto;padding:0 18px 50px}.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px;box-shadow:0 8px 28px #1827460a}
+.kicker{font-size:11px;letter-spacing:1.5px;color:var(--blue);font-weight:700}.title{font-size:27px;margin:9px 0 7px}.sub{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:7px}.field input{width:100%;border:1px solid var(--line);border-radius:7px;padding:11px;font-size:14px}
+.instructions{background:#f7f9fc;border:1px solid var(--line);border-radius:8px;padding:15px 18px;font-size:13px;color:#475467;line-height:1.7}.instructions strong{color:var(--ink)}
+.progressrow{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin:24px 0 8px}.track{height:6px;background:#edf0f5;border-radius:10px;overflow:hidden}.bar{height:100%;width:0;background:var(--blue);transition:width .2s}
+.question{padding:22px 0;border-bottom:1px solid var(--line)}.qhead{font-size:14px;font-weight:700;margin-bottom:14px}.num{color:var(--blue);margin-right:8px}
+.option{display:flex;align-items:center;gap:11px;padding:11px 12px;border:1px solid var(--line);border-radius:7px;margin:8px 0;cursor:pointer;font-size:14px;transition:.15s}.option:hover{border-color:#9bb4ed;background:#f8faff}.option:has(input:checked){border-color:var(--blue);background:#f1f5ff}.option input{accent-color:var(--blue)}
+.actions{display:flex;justify-content:flex-end;gap:10px;margin-top:24px}button{border:0;border-radius:7px;padding:12px 18px;font-size:13px;font-weight:700;cursor:pointer}.submit{background:var(--blue);color:white}.reset{background:#eef1f6;color:#344054}
+button:disabled{opacity:.45;cursor:not-allowed}.result{display:none;margin-top:22px;border:1px solid #b7e3cd;background:#f0faf5;border-radius:9px;padding:20px}.score{font-size:34px;font-weight:700;color:var(--green);margin:8px 0}.review{margin-top:15px}.review div{font-size:13px;line-height:1.6;padding:10px 0;border-top:1px solid #d9eee2}
+.footer{text-align:center;color:#98a2b3;font-size:11px;margin-top:18px}
+@media(max-width:600px){.panel{padding:20px}.meta{grid-template-columns:1fr}.title{font-size:23px}.top{padding:16px 20px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">ASSESSMENT SERVICES</div><div class="tag">SAMPLE ASSESSMENT</div></header>
+<main>
+<section class="panel">
+<div class="kicker">GENERAL KNOWLEDGE • SOCIAL STUDIES</div>
+<h1 class="title">Social Studies Assessment</h1>
+<p class="sub">Please read the instructions carefully and answer all questions before submitting your assessment.</p>
+<div class="meta">
+ <div class="field"><label for="candidate">Candidate name</label><input id="candidate" type="text" placeholder="Enter your name"></div>
+ <div class="field"><label for="reference">Assessment reference</label><input id="reference" value="GS-2026-001" readonly></div>
+</div>
+<div class="instructions"><strong>Instructions</strong><br>• This assessment contains 5 multiple-choice questions.<br>• Select one answer for each question.<br>• Each question carries 1 mark. Total: 5 marks.<br>• Review your answers, then select <strong>Submit assessment</strong>.</div>
+<div class="progressrow"><span>COMPLETION</span><span id="count">0 of 5 answered</span></div>
+<div class="track"><div class="bar" id="bar"></div></div>
+<form id="exam">
+<div class="question"><div class="qhead"><span class="num">01</span>What is the capital city of Rwanda?</div>
+<label class="option"><input type="radio" name="q1" value="0"> A. Kampala</label><label class="option"><input type="radio" name="q1" value="1"> B. Kigali</label><label class="option"><input type="radio" name="q1" value="2"> C. Nairobi</label><label class="option"><input type="radio" name="q1" value="3"> D. Bujumbura</label></div>
+<div class="question"><div class="qhead"><span class="num">02</span>On which continent is Rwanda located?</div>
+<label class="option"><input type="radio" name="q2" value="0"> A. Asia</label><label class="option"><input type="radio" name="q2" value="1"> B. Europe</label><label class="option"><input type="radio" name="q2" value="2"> C. Africa</label><label class="option"><input type="radio" name="q2" value="3"> D. South America</label></div>
+<div class="question"><div class="qhead"><span class="num">03</span>Which institution is responsible for making laws in Rwanda?</div>
+<label class="option"><input type="radio" name="q3" value="0"> A. Parliament</label><label class="option"><input type="radio" name="q3" value="1"> B. Hospitals</label><label class="option"><input type="radio" name="q3" value="2"> C. Schools</label><label class="option"><input type="radio" name="q3" value="3"> D. Banks</label></div>
+<div class="question"><div class="qhead"><span class="num">04</span>What is the main purpose of a national flag?</div>
+<label class="option"><input type="radio" name="q4" value="0"> A. To decorate buildings</label><label class="option"><input type="radio" name="q4" value="1"> B. To represent a country</label><label class="option"><input type="radio" name="q4" value="2"> C. To identify schools</label><label class="option"><input type="radio" name="q4" value="3"> D. To advertise products</label></div>
+<div class="question"><div class="qhead"><span class="num">05</span>Which of the following is a natural resource?</div>
+<label class="option"><input type="radio" name="q5" value="0"> A. Plastic</label><label class="option"><input type="radio" name="q5" value="1"> B. Petroleum</label><label class="option"><input type="radio" name="q5" value="2"> C. Computer</label><label class="option"><input type="radio" name="q5" value="3"> D. Concrete</label></div>
+<div class="actions"><button type="button" class="reset" id="reset">Clear answers</button><button type="submit" class="submit" id="submit">Submit assessment</button></div>
+</form>
+<div class="result" id="result" aria-live="polite"><div class="kicker">SUBMISSION CONFIRMATION</div><h2 style="margin:8px 0">Assessment completed</h2><div id="candidateResult"></div><div class="score" id="score"></div><div id="message"></div><div class="review" id="review"></div><div class="actions"><button class="reset" onclick="location.reload()">Retake assessment</button></div></div>
+</section>
+<div class="footer">Demonstration assessment • Not an official examination or hiring assessment</div>
+</main>
+<script>
+const answers=[1,2,0,1,1];
+const explanations=[
+" Kigali is the capital city of Rwanda.",
+" Rwanda is located in East Africa, on the African continent.",
+" Parliament is the national law-making institution.",
+" A national flag is a symbol representing a country.",
+" Petroleum is a naturally occurring resource."
+];
+const form=document.getElementById('exam');
+function updateProgress(){
+ const n=answers.filter((_,i)=>form.querySelector(`input[name="q${i+1}"]:checked`)).length;
+ document.getElementById('count').textContent=`${n} of 5 answered`;
+ document.getElementById('bar').style.width=(n/5*100)+'%';
+}
+form.addEventListener('change',updateProgress);
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ const selected=answers.map((_,i)=>form.querySelector(`input[name="q${i+1}"]:checked`));
+ const missing=selected.findIndex(x=>!x);
+ if(missing!==-1){alert(`Please answer question ${missing+1} before submitting.`);document.querySelectorAll('.question')[missing].scrollIntoView({behavior:'smooth',block:'center'});return;}
+ const score=selected.reduce((sum,x,i)=>sum+(Number(x.value)===answers[i]?1:0),0);
+ const name=document.getElementById('candidate').value.trim()||'Candidate';
+ document.getElementById('candidateResult').textContent=`Candidate: ${name}`;
+ document.getElementById('score').textContent=`${score} / 5`;
+ document.getElementById('message').textContent=score===5?'Excellent work.':score>=3?'Assessment submitted. Good effort.':'Assessment submitted. Review the explanations below.';
+ document.getElementById('review').innerHTML=answers.map((a,i)=>{
+ const chosen=Number(selected[i].value),opts=[['Kampala','Kigali','Nairobi','Bujumbura'],['Asia','Europe','Africa','South America'],['Parliament','Hospitals','Schools','Banks'],['To decorate buildings','To represent a country','To identify schools','To advertise products'],['Plastic','Petroleum','Computer','Concrete']];
+ return `<div><strong>Question ${i+1}:</strong> ${chosen===a?'Correct':'Incorrect'} — Correct answer: ${opts[i][a]}. ${explanations[i]}</div>`;
+ }).join('');
+ form.style.display='none';document.querySelector('.progressrow').style.display='none';document.querySelector('.track').style.display='none';
+ document.getElementById('result').style.display='block';
+ document.getElementById('result').scrollIntoView({behavior:'smooth',block:'start'});
+});
+document.getElementById('reset').addEventListener('click',()=>{form.reset();updateProgress();});
+</script>
+</body>
+</html>
